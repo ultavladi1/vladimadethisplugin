@@ -1,0 +1,27 @@
+name: ProtectionSticks
+version: 1.0.0
+main: com.opcraft.protectionsticks.ProtectionSticksPlugin
+api-version: 1.20
+author: YourServer
+
+commands:
+  protectionstick:
+    description: Gives you the Protection Stick (used to select and protect an area).
+    usage: /protectionstick
+    permission: protectionsticks.use
+    permission-message: Only OPs can use this command.
+  unprotectionstick:
+    description: Gives you the Unprotection Stick (used to select and unprotect an area).
+    usage: /unprotectionstick
+    permission: protectionsticks.use
+    permission-message: Only OPs can use this command.
+  listprotections:
+    description: Lists all currently protected regions.
+    usage: /listprotections
+    permission: protectionsticks.use
+    permission-message: Only OPs can use this command.
+
+permissions:
+  protectionsticks.use:
+    description: Allows use of the protection/unprotection sticks and commands.
+    default: op
